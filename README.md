@@ -1,4 +1,4 @@
-# Customer Insight Engine
+# Consumer Behaviour Analysis
 
 A complete analytics project that uncovers patterns, segments, and trends in retail customer shopping behavior. Combines SQL, Python, Power BI, and executive reporting in one workflow.
 
